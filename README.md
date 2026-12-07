@@ -7,11 +7,34 @@ A plugin for [DeepSeek Harness](https://deepseek.com/) (DSH) that permanently de
 
 Built and verified against `@deepseek-ai/dsh` **0.2.2-rc.5**.
 
+中文说明：[README.zh-CN.md](README.zh-CN.md)
+
 ## Features
 
 - **Sidebar action** — every Session row's `⋯` menu gains **Delete session**. Confirm in the dialog and the session's log directory is removed, the row leaves the sidebar, and the workspace account forgets the session.
 - **Agent tool** — the Host half registers `delete_session({ sessionIds: string[] })`, so an agent can delete the sessions you name, in batches of up to 20.
 - **Refuses unsafe deletions** — a session that is still live in the process (such as the one you are chatting in) cannot be torn down; the call fails with `in-use` and asks you to restart DSH first.
+
+## Usage
+
+**From the sidebar**
+
+1. Find the target Session in the left list.
+2. Open that row's `⋯` actions menu.
+3. Choose **Delete session**.
+4. Confirm in the dialog.
+
+The row leaves the sidebar and its log directory is removed from disk.
+
+**From an agent**
+
+Ask the agent to delete a session by id, or call the tool directly:
+
+```json
+{ "sessionIds": ["session-01234567-89ab-cdef-0123-456789abcdef"] }
+```
+
+Up to 20 ids per call.
 
 ## Install
 
