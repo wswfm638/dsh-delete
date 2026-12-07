@@ -1,0 +1,45 @@
+<svg width="640" height="300" viewBox="0 0 640 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A Session row actions menu with a Delete session row, and its confirmation dialog">
+  <defs>
+    <clipPath id="sd-preview-card">
+      <rect x="40" y="30" width="560" height="240" rx="16"/>
+    </clipPath>
+  </defs>
+  <rect x="40" y="30" width="560" height="240" rx="16" fill="#FFFFFF"/>
+  <g clip-path="url(#sd-preview-card)">
+    <rect x="40" y="30" width="150" height="240" fill="#EEF3FA"/>
+    <rect x="56" y="50" width="86" height="8" rx="4" fill="#C6D2E2"/>
+    <rect x="56" y="74" width="112" height="7" rx="3.5" fill="#C6D2E2"/>
+    <rect x="56" y="92" width="96" height="7" rx="3.5" fill="#C6D2E2"/>
+    <rect x="48" y="112" width="134" height="24" rx="7" fill="#E1E9F7"/>
+    <rect x="56" y="121" width="82" height="6" rx="3" fill="#5F6F86"/>
+    <rect x="56" y="148" width="100" height="7" rx="3.5" fill="#C6D2E2"/>
+    <rect x="56" y="166" width="88" height="7" rx="3.5" fill="#C6D2E2"/>
+    <rect x="56" y="184" width="104" height="7" rx="3.5" fill="#C6D2E2"/>
+    <rect x="232" y="118" width="330" height="8" rx="4" fill="#E3E9F2"/>
+    <rect x="232" y="146" width="300" height="6" rx="3" fill="#EEF2F8"/>
+    <rect x="232" y="166" width="256" height="6" rx="3" fill="#EEF2F8"/>
+    <rect x="232" y="200" width="330" height="40" rx="10" fill="#F8FAFD" stroke="#E4EAF3" stroke-width="1.5"/>
+  </g>
+  <rect x="40" y="30" width="560" height="240" rx="16" stroke="#D9E1EC" stroke-width="1.5"/>
+
+  <rect x="332" y="92" width="244" height="142" rx="12" fill="#2F3B4C" opacity="0.08"/>
+  <rect x="326" y="84" width="244" height="142" rx="12" fill="#FFFFFF" stroke="#D9E1EC" stroke-width="1.5"/>
+  <rect x="346" y="104" width="104" height="9" rx="4.5" fill="#2F3B4C"/>
+  <rect x="346" y="126" width="188" height="6" rx="3" fill="#C6D2E2"/>
+  <rect x="346" y="140" width="148" height="6" rx="3" fill="#C6D2E2"/>
+  <rect x="346" y="160" width="164" height="5" rx="2.5" fill="#E1E7F0"/>
+  <rect x="438" y="186" width="52" height="24" rx="8" fill="#F4F7FB" stroke="#DCE3ED" stroke-width="1.5"/>
+  <rect x="452" y="196" width="24" height="4" rx="2" fill="#8FA0B8"/>
+  <rect x="500" y="186" width="52" height="24" rx="8" fill="#D6453A"/>
+  <rect x="513" y="196" width="26" height="4" rx="2" fill="#FFFFFF"/>
+
+  <rect x="170" y="104" width="156" height="102" rx="10" fill="#FFFFFF" stroke="#D9E1EC" stroke-width="1.5"/>
+  <rect x="184" y="116" width="9" height="9" rx="2.5" fill="#B9C6D8"/>
+  <rect x="200" y="118" width="62" height="5" rx="2.5" fill="#8FA0B8"/>
+  <rect x="184" y="138" width="9" height="9" rx="2.5" fill="#B9C6D8"/>
+  <rect x="200" y="140" width="74" height="5" rx="2.5" fill="#8FA0B8"/>
+  <rect x="184" y="160" width="9" height="9" rx="2.5" fill="#D6453A"/>
+  <path d="M187.4 162.4h2.2M188 162.4v-.9h1v.9M187.1 162.4l.2 4.1c0 .3.2.5.5.5h1.8c.3 0 .5-.2.5-.5l.2-4.1" stroke="#FFFFFF" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="200" y="162" width="54" height="5" rx="2.5" fill="#D6453A"/>
+  <rect x="170" y="180" width="140" height="1" fill="#EDF1F7"/>
+</svg>

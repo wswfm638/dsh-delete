@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session deleter",
+    "description": "Adds Delete session to a Session row's actions menu: open a row's ⋯ menu, choose Delete session, and confirm to permanently remove that conversation's stored log from disk and from the sidebar, with no undo. Deleting also removes the session's subagent logs, its projection-cache row, and its workspace account entry, and prunes the project directory once no session remains in it. A delete_session agent tool deletes sessions by id in batches. A session still loaded in this process, such as the one you are chatting in, cannot be deleted; restart DSH first. Content-addressed attachments shared with other sessions are left in place, and the full-text search index drops the deleted session on its next search. Turning the plugin off removes both the menu row and the tool; deleted content never comes back.",
+    "detail": "docs/DETAIL.md"
+  }
+}
